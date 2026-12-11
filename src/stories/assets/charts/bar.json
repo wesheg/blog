@@ -13,11 +13,45 @@
     }
   ],
   "tooltip": {},
-  "title": {
-    "text": "Title",
-    "subtext": "Subtitle",
-    "left": 50
-  },
+  "title": [
+    {
+      "text": "Title",
+      "subtext": "Subtitle",
+      "left": 50
+    },
+    {
+      "subtext": "Source:",
+      "left": 50,
+      "bottom": 5
+    },
+    {
+      "subtext": "Somelink",
+      "left": 100,
+      "bottom": 5,
+      "sublink": "./",
+      "subtarget": "blank",
+      "subtextStyle": {
+        "color": "blue"
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "line",
+      "left": 103,
+      "bottom": 4,
+      "shape": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 50,
+        "y2": 0
+      },
+      "style": {
+        "stroke": "blue",
+        "linieWidth": 1
+      }
+    }
+  ],
   "grid": {
     "left": 50
   }
