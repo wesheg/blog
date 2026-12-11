@@ -22,12 +22,12 @@
     {
       "subtext": "Source:",
       "left": 50,
-      "bottom": 5
+      "bottom": 20
     },
     {
       "subtext": "Somelink",
       "left": 100,
-      "bottom": 5,
+      "bottom": 20,
       "sublink": "./",
       "subtarget": "blank",
       "subtextStyle": {
@@ -39,7 +39,7 @@
     {
       "type": "line",
       "left": 103,
-      "bottom": 4,
+      "bottom": 19,
       "shape": {
         "x1": 0,
         "y1": 0,
