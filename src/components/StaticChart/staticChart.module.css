@@ -24,4 +24,5 @@
   font-size: var(--fontsize-h5);
   font-weight: 500;
   opacity: 75%;
+  margin: 1rem 0;
 }
