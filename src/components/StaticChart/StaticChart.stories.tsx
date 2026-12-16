@@ -16,6 +16,12 @@ export const BarChart: Story = {
   },
 };
 
+export const LineChart: Story = {
+  args: {
+    source: "/assets/charts/line.json",
+  },
+};
+
 export const Error: Story = {
   args: {
     source: "/assets/charts/does-not-exist.json",
