@@ -1,4 +1,27 @@
+.outerContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+  border: 2px solid var(--foreground);
+  border-radius: 1em;
+}
+
 .chartContainer {
   width: 100%;
   height: clamp(20rem, 400px, 70vh);
+}
+
+.errorImg {
+  height: 100%;
+  max-height: 300px;
+  width: auto;
+}
+
+.errorMsg {
+  display: flex;
+  justify-content: center;
+  font-size: var(--fontsize-h5);
+  font-weight: 500;
+  opacity: 75%;
 }

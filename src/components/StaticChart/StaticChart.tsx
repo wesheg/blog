@@ -1,4 +1,6 @@
+"use client";
 import * as echarts from "echarts";
+import Image from "next/image";
 import styles from "./staticChart.module.css";
 import { useEffect, useRef, useState } from "react";
 import type { EChartsOption } from "echarts";
@@ -47,11 +49,22 @@ export const StaticChart = ({ source }: ChartProps) => {
   }, [source]);
 
   if (isError) {
-    return <div>Unable to do something</div>;
+    return (
+      <div className={styles.outerContainer}>
+        <span className={styles.errorMsg}>Error Loading Chart</span>
+        <Image
+          src="/avatars/error.svg"
+          className={styles.errorImg}
+          width={100}
+          height={100}
+          alt="error icon"
+        />
+      </div>
+    );
   }
 
   return (
-    <div>
+    <div className={styles.outerContainer}>
       {isLoading && "loading..."}
       <div ref={ref} className={styles.chartContainer} />
     </div>
