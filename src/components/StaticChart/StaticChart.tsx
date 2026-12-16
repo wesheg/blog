@@ -3,6 +3,7 @@ import * as echarts from "echarts";
 import Image from "next/image";
 import styles from "./staticChart.module.css";
 import { useEffect, useRef, useState } from "react";
+import { LoadingSpinner } from "@ui/components";
 import type { EChartsOption } from "echarts";
 
 type ChartProps = {
@@ -65,8 +66,12 @@ export const StaticChart = ({ source }: ChartProps) => {
 
   return (
     <div className={styles.outerContainer}>
-      {isLoading && "loading..."}
       <div ref={ref} className={styles.chartContainer} />
+      {isLoading && (
+        <div className={styles.loadingSpinnerContainer}>
+          <LoadingSpinner />
+        </div>
+      )}
     </div>
   );
 };
